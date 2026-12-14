@@ -3,39 +3,65 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/banner-tux-mac-green-dark.v14.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/banner-tux-mac-green-light.v14.svg">
-<img src="assets/banner-tux-mac-green-light.v14.svg" width="960" alt="Benjamin Aguilar — perfil animado en terminal YAML">
+<img src="assets/banner-tux-mac-green-light.v14.svg" width="960" alt="Benjamin Aguilar — Software Engineer">
 </picture>
 </a>
-<br>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=700&amp;size=26&amp;duration=2600&amp;pause=900&amp;color=4ADE80&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Python+-+Odoo+-+IA+-+Cloud+-+Tecnologia" alt="Python · Odoo · IA · Cloud · Tecnología">
-<br>
-<img src="https://komarev.com/ghpvc/?username=Benjyyy16&amp;style=flat&amp;color=4ade80&amp;label=profile+views" alt="Visitas al perfil">
+
+**Software Engineer · ERP & Integraciones · Applied AI**
+
+[Portafolio](https://aguilarb.tech) · [LinkedIn](https://www.linkedin.com/in/benjamin-aguilar-b-847846347/)
+
 </div>
 
-## Hola, soy Benjamin 👋
+## Sobre mí
 
-**Software Developer · AI Product Builder · Estudiante de Ingeniería Informática 🇨🇱**
+Soy desarrollador de software en Chile y estudiante de Ingeniería Informática. Trabajo con sistemas empresariales en producción, principalmente Odoo y Python, desde el levantamiento de requerimientos hasta el despliegue y mantenimiento.
 
-Construyo soluciones para problemas reales de negocio: desarrollo backend, ERP/CRM en producción, integraciones, cloud e inteligencia artificial.
+He sido responsable del desarrollo de alrededor de 40 módulos personalizados de Odoo, integraciones con servicios externos y automatización de procesos administrativos, financieros y operacionales. También he desarrollado un asistente de IA conectado a Odoo para consultar información empresarial mediante lenguaje natural.
 
-Trabajo con **Odoo, Python y FastAPI**, desarrollando y manteniendo sistemas empresariales, APIs e integraciones con plataformas de facturación electrónica y el **SII de Chile**. Esta experiencia incluye entender requerimientos, resolver incidentes, trabajar con datos y mantener servicios utilizados en operaciones diarias.
+Me interesa construir software confiable, diseñar integraciones y aplicar inteligencia artificial a problemas reales de negocio.
 
-Integro IA en mi flujo de ingeniería con **ChatGPT, Claude y Conductor** para arquitectura, análisis de código, automatización, documentación y prototipado. La uso como complemento del conocimiento técnico y la comprensión del software.
+## Proyectos destacados
 
-Actualmente profundizo en **arquitectura y seguridad AWS, Cloud & DevOps, Docker y Kubernetes**. Me interesan el desarrollo seguro, la seguridad de aplicaciones y **DevSecOps**. Fuera del trabajo y la universidad, construyo productos y convierto lo que aprendo en soluciones útiles.
+| Proyecto | Descripción | Tecnologías |
+| --- | --- | --- |
+| **[SOVIAK](https://github.com/Benjyyy16/Infraestructura-y-devtools-)** | Runtime de gobernanza para agentes de IA: políticas, aprobaciones humanas, ejecución controlada y auditoría. | Python · FastAPI · Docker |
+| **[Datgent](https://github.com/Benjyyy16/Hackaton-Codigo-Facilito-Agentes-especializados)** | Plataforma de análisis de riesgo de proyectos mediante agentes especializados y evidencia trazable. Repositorio del frontend. | React · TypeScript · Vite |
 
-**Build. Learn. Deploy. Repeat.**
+## Experiencia profesional
 
-## Stack y herramientas
+La mayor parte de mis desarrollos profesionales se encuentra en repositorios privados por confidencialidad. Mi experiencia incluye:
 
-| Área | Tecnologías y prácticas |
+- Desarrollo y mantenimiento de módulos ERP.
+- Integraciones mediante APIs con SII y Bsale.
+- Automatización de procesos y tratamiento de datos empresariales.
+- Asistentes conversacionales conectados a sistemas internos.
+- Resolución de incidencias y mejoras de aplicaciones en producción.
+
+## Stack técnico
+
+| Área | Tecnologías |
 | --- | --- |
 | Backend | Python · FastAPI · Node.js · REST APIs |
-| ERP / CRM e integraciones | Odoo · PostgreSQL · XML · ERP/CRM · Facturación electrónica · Integraciones SII |
-| Frontend | React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind CSS |
-| Datos y plataformas | PostgreSQL · SQL · Supabase · Vercel |
-| Cloud y DevOps | AWS · Docker · Linux · Git · GitHub · CI/CD · Infraestructura como código |
-| IA y automatización | OpenAI · LLM · Agentes · RAG · Tool Calling · Prompt Engineering · WhatsApp API |
-| Desarrollo asistido por IA | ChatGPT · Claude · Conductor · Cursor · VS Code |
-| Seguridad | Ciberseguridad · DevSecOps · Seguridad de aplicaciones · Redes · Fundamentos de ethical hacking |
-| En formación | AWS Cloud Architecture · Cloud Security · Kubernetes |
+| ERP e integraciones | Odoo · PostgreSQL · XML · Facturación electrónica |
+| Frontend | React · Next.js · TypeScript · JavaScript · Tailwind CSS |
+| Datos | PostgreSQL · SQL · Supabase |
+| Infraestructura | Docker · Linux · AWS · Git · GitHub Actions |
+| Inteligencia artificial | OpenAI · Anthropic · Agentes · Tool calling |
+| En formación | Arquitectura cloud · Seguridad · Kubernetes |
+
+## Formación y proyectos académicos
+
+Formación complementaria en AWS Academy, Red Hat Academy, Cisco e IBM, en áreas de cloud, inteligencia artificial, Linux, redes y seguridad.
+
+| Proyecto | Descripción |
+| --- | --- |
+| [Biblioteca Virtual](https://github.com/Benjyyy16/biblioteca-python) | Aplicación de escritorio en Python y Tkinter, con roles, catálogo, préstamos y tests. |
+| [Minimarket POO](https://github.com/Benjyyy16/Minimarket-POO) | Inventario en Java con programación orientada a objetos y tests JUnit. |
+| [Interfaz de Notas](https://github.com/Benjyyy16/Interfaz-notas-POO) | Aplicación Java Swing con validación de datos y tests. |
+
+Otros repositorios públicos corresponden a ejercicios y proyectos de aprendizaje.
+
+---
+
+Más sobre mi experiencia y proyectos en **[aguilarb.tech](https://aguilarb.tech)**.
