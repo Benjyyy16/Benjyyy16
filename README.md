@@ -49,10 +49,10 @@ Una selección de desarrollos profesionales y proyectos propios cuyo código fue
 </tr>
 <tr>
 <td width="50%" valign="top">
-<strong>🔒 SII Connector</strong><br>
-<sub>Integraciones tributarias</sub>
-<p>Integración de sistemas empresariales con servicios de facturación electrónica y el Servicio de Impuestos Internos de Chile.</p>
-<sub>Python · Odoo · XML</sub>
+<strong>🔒 Web Scraping & Data Automation</strong><br>
+<sub>Proyecto empresarial · Automatización de datos</sub>
+<p>Desarrollo de una solución de extracción automatizada de información web para un proyecto empresarial.</p>
+<sub>Web scraping · Automatización · Datos</sub>
 </td>
 <td width="50%" valign="top">
 <strong>🔒 Plataforma universitaria</strong><br>
@@ -84,7 +84,7 @@ El código fuente, los datos de clientes y los detalles internos de estos proyec
 La mayor parte de mis desarrollos profesionales se encuentra en repositorios privados por confidencialidad. Mi experiencia incluye:
 
 - Desarrollo y mantenimiento de módulos ERP.
-- Integraciones mediante APIs con SII y Bsale.
+- Integraciones mediante APIs con plataformas empresariales y Bsale.
 - Automatización de procesos y tratamiento de datos empresariales.
 - Asistentes conversacionales conectados a sistemas internos.
 - Resolución de incidencias y mejoras de aplicaciones en producción.
